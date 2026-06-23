@@ -39,7 +39,7 @@
     "vuex-persistedstate": "^4.0.0"
   },
   "devDependencies": {
-    "@babel/core": "^7.14.8",
+    "@babel/core": "^7.29.6",
     "@babel/preset-env": "^7.14.8",
     "@nuxt/cli-edge": "^2.16.0-27720022.54e852f",
     "@nuxt/core-edge": "^2.16.0-27720022.54e852f",
